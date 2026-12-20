@@ -1,7 +1,7 @@
 # PC-Clock: Orthogonal Dual-Axis Plasma Cell Molecular Clock & Senescence-Escape Framework
 
 <!-- ZENODO-DOI-BADGE:START -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25448962.svg)](https://doi.org/10.5281/zenodo.25448962)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25449087.svg)](https://doi.org/10.5281/zenodo.25449087)
 <!-- ZENODO-DOI-BADGE:END -->
 
 `pcclock` is a zero-outcome-leakage, cross-platform (bulk RNA-seq, microarray, and single-cell RNA-seq) computational framework that orthogonally decouples **physiological Long-Lived Plasma Cell (LLPC) quiescence (`PC_Longevity`)** from **pathological Oncogene-Induced Senescence (`PC_SenBarrier`)** and **proliferative/chromosomal-instability senescence escape (`PC_Escape`, `SEI = PC_Escape - PC_SenBarrier`)**.
