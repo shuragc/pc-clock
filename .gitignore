@@ -1,0 +1,22 @@
+# Python / R / OS caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+.Rhistory
+.RData
+desktop.ini
+Thumbs.db
+
+# Internal operational docs, drafts, and submission packages
+HANDOVER_ANTIGRAVITY.md
+AG_DATA_POOL_MANIFEST.md
+RESEARCH_PLANS_3_BRANCHES.md
+FINAL_RESEARCH_REPORT_PC_CLOCK.md
+submission_package_*/
+branch1_pan_bcell_complexity/
+branch3_tme_senescence/
